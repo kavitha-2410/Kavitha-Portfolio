@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>T. Kavitha — Frontend &amp; Aspiring Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Professional portfolio of T. Kavitha, Computer Science and Engineering student, Frontend Developer, and Aspiring Full Stack Developer skilled in HTML5, CSS3, Bootstrap, JavaScript, C, and SQL (MySQL)."
+    />
+    <meta property="og:title" content="T. Kavitha — Frontend & Aspiring Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Explore projects, CodeAlpha internship experience, verified certifications, academic background, and dynamic ATS resume for T. Kavitha."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F6F7FC] text-slate-900 antialiased transition-colors duration-300 dark:bg-[#070A19] dark:text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
